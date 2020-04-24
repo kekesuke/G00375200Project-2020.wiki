@@ -1,4 +1,4 @@
 ![](http://prntscr.com/s5fo4q)
-Home page looking like that the main idea of the app is to help the user check the currencies set up some notes and check near by banks so he can exchange money if he have to.
+Home page looking like that the screenshot above.The main idea of the app is to help the user check the currencies set up some notes and check near by banks so he can exchange money if he have to.
 Once the user open the map he going to see the above screen he has to select from and to currency and enter amount so it will print the amount and the current rate.
 The currency rate is update it every time the app is opened and it stores the current rate of the money 
